@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Star Wing</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="game-panel" aria-label="Star Wing arcade game">
+        <div class="hud" aria-live="polite">
+          <div>
+            <span class="hud-label">Score</span>
+            <strong id="score">0</strong>
+          </div>
+          <div>
+            <span class="hud-label">High</span>
+            <strong id="highScore">0</strong>
+          </div>
+          <div>
+            <span class="hud-label">Level</span>
+            <strong id="level">1</strong>
+          </div>
+          <div>
+            <span class="hud-label">Lives</span>
+            <strong id="lives">3</strong>
+          </div>
+        </div>
+        <div class="status-strip">
+          <span class="status-chip" id="powerStatus">Loadout: Standard</span>
+          <div class="session-controls">
+            <button class="secondary-button" id="pauseButton" type="button">Pause</button>
+            <button class="secondary-button danger" id="exitButton" type="button">Exit</button>
+          </div>
+        </div>
+
+        <div class="stage-wrap">
+          <canvas id="gameCanvas" width="480" height="640"></canvas>
+
+          <div class="overlay is-visible" id="overlay">
+            <div class="overlay-content">
+              <p class="eyebrow">Arcade Mission</p>
+              <h1>Star Wing</h1>
+              <p id="statusText">Hold the line and clear the formation.</p>
+              <button class="primary-button" id="startButton" type="button">Start</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="touch-controls" aria-label="Touch controls">
+          <button class="touch-button" data-control="left" type="button" aria-label="Move left">
+            <span aria-hidden="true"></span>
+          </button>
+          <button class="touch-button fire" data-control="fire" type="button" aria-label="Fire">
+            <span aria-hidden="true"></span>
+          </button>
+          <button class="touch-button" data-control="right" type="button" aria-label="Move right">
+            <span aria-hidden="true"></span>
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <script src="js/core.js"></script>
+    <script src="js/gameplay.js"></script>
+    <script src="js/render.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
